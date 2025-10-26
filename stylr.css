@@ -1,0 +1,46 @@
+body {
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-family: 'Times New Roman', Times, serif;
+    }
+
+    header {
+      background-color: #9e3a51;
+      color: white;
+      padding: 40px;
+      text-align: center;
+      font-family: 'Times New Roman', Times, serif;
+      
+    }
+
+    .content {
+      padding: 20px;
+      height: 2200px; 
+      background: linear-gradient(to bottom, #f0f0f0, #d0d0d0);
+    }
+
+    #scrollTopBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #af4c70;
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      z-index: 1000;
+    }
+
+    #scrollTopBtn:hover {
+      opacity: 1;
+    }
+
+    #scrollTopBtn.show {
+      opacity: 0.7;
+    }
+
